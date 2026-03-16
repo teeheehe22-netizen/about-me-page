@@ -1,0 +1,22 @@
+body {
+    font-family: Trebuchet MS;
+    background-color: rgba(95, 0, 247, 0.23);
+    margin: 35px;
+    text-align: center;
+}
+
+h1 {
+    color:rgb(23, 0, 50);
+    background-color: #5b01e269;
+    text-align: center;
+}
+
+h2 {
+    color:rgb(23, 0, 50);
+    text-align: center;
+}
+
+section {
+    background: transparent;
+    margin: 50px
+}
